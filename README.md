@@ -9,13 +9,11 @@
 
 ## 一、專案截圖
 
-> （待補上實際遊玩與場景截圖至 `Docs/` 目錄）
+<img width="1280" height="715" alt="image" src="https://github.com/user-attachments/assets/cf540c10-95b3-4ff9-9187-3f6c5df28573" />
 
-<!--
-![遊戲執行畫面（3D 角色、金銀銅幣掉落、金額與倒數計時 UI）](Docs/gameplay.png)
+<img width="1279" height="800" alt="image" src="https://github.com/user-attachments/assets/ca60d066-a161-4114-b3d8-be6239a6f1f8" />
 
-![Unity Scene 場景配置畫面（Ground、Player、Directional Light 與 Main Camera）](Docs/scene_view.png)
--->
+
 
 ---
 
@@ -27,7 +25,7 @@
 
 ## 三、YouTube 演示影片
 
-- **YouTube 演示影片**: （待補上連結）
+- **YouTube 演示影片**:https://youtu.be/vCzQ1_ty2FU
 
 ---
 
